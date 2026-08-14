@@ -1,0 +1,109 @@
+.academics-page {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #f9fafb;
+  border-radius: 16px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+.academics-hero {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.academics-hero h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #111827;
+}
+
+.academics-hero p {
+  margin: 8px auto 0;
+  color: #4b5563;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.academics-dropdowns {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.dropdown-group {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dropdown-group label {
+  color: #374151;
+  font-weight: 600;
+}
+
+.dropdown-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #111827;
+  font-size: 1rem;
+}
+
+.dropdown-group select:disabled {
+  background: #f3f4f6;
+  color: #9ca3af;
+}
+
+.programme-details {
+  padding: 24px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+}
+
+.programme-details h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.programme-details p {
+  margin: 0 0 16px;
+  color: #4b5563;
+}
+
+.programme-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: #374151;
+}
+
+.programme-meta span {
+  background: #f3f4f6;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+.apply-btn {
+  padding: 12px 22px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.apply-btn:hover {
+  background: #1d4ed8;
+}

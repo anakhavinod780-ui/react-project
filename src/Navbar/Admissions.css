@@ -1,0 +1,128 @@
+/* Page */
+
+.admission-page{
+    background:#eef3f9;
+    min-height:100vh;
+    padding:60px 20px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Header */
+
+.admission-header{
+    background:linear-gradient(135deg,#002147,#004080);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+    border-radius:15px;
+    margin-bottom:40px;
+}
+
+.admission-header h1{
+    font-size:42px;
+    margin-bottom:15px;
+    color:white;
+}
+
+.admission-header p{
+    max-width:850px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* Container */
+
+.admission-container{
+    margin:auto;
+}
+
+/* Cards */
+
+.admission-card{
+    background:#003366;
+    color:white;
+    padding:40px;
+    border-radius:15px;
+    margin-bottom:25px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.admission-card:hover{
+    transform:translateY(-5px);
+}
+
+.admission-card h2{
+    color:white;
+    margin-bottom:20px;
+    border-left:5px solid white;
+    padding-left:12px;
+}
+
+.admission-card h3{
+    color:white;
+}
+
+.admission-card p{
+    color:#f1f5f9;
+    line-height:1.8;
+}
+
+.admission-card ul{
+    padding-left:22px;
+}
+
+.admission-card li{
+    color:white;
+    margin-bottom:12px;
+}
+
+/* Details Grid */
+
+.details{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.detail-box{
+    background:#0b4f8a;
+    border-left:4px solid white;
+    border-radius:10px;
+    padding:20px;
+}
+
+.detail-box h3{
+    color:white;
+}
+
+.detail-box p{
+    color:white;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.admission-header{
+    padding:40px 20px;
+}
+
+.admission-header h1{
+    font-size:30px;
+}
+
+.admission-header p{
+    font-size:16px;
+}
+
+.details{
+    grid-template-columns:1fr;
+}
+
+.admission-card{
+    padding:20px;
+}
+
+}

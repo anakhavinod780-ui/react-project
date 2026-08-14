@@ -1,0 +1,41 @@
+.all-footer {
+  background-color: #003466;
+  color: white;
+  padding: 40px 20px;
+  margin-top: 50px;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.footer-container h2 {
+  margin-bottom: 15px;
+  font-size: 30px;
+  color: white;
+}
+
+.footer-container p {
+  line-height: 1.8;
+  margin: 10px 0;
+}
+
+.footer-details {
+  margin-top: 20px;
+}
+
+.footer-details p {
+  font-size: 16px;
+}
+
+.all-footer hr {
+  margin: 30px 0;
+  border: 1px solid #555;
+}
+
+.copyright {
+  color: #ccc;
+  font-size: 14px;
+}
